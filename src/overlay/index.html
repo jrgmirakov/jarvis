@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Jarvis</title>
+<link rel="stylesheet" href="overlay.css" />
+</head>
+<body>
+  <div id="panel" class="panel">
+    <div class="titlebar">
+      <div class="brand"><span class="dot" id="statusDot"></span> JARVIS</div>
+      <div class="hint">Insert — закрыть/открыть · Insert+ЛКМ — область экрана · Insert+P — приватность</div>
+    </div>
+
+    <div id="messages" class="messages"></div>
+
+    <div id="reminderBar" class="reminder-bar hidden">
+      <span id="reminderText"></span>
+      <div class="reminder-actions">
+        <button id="reminderYes">Да, поработаю</button>
+        <button id="reminderNo">Чилю</button>
+      </div>
+    </div>
+
+    <div id="imagePreviewWrap" class="image-preview-wrap hidden">
+      <img id="imagePreview" class="image-preview" />
+      <button id="imageClear" class="image-clear" title="убрать картинку">×</button>
+    </div>
+
+    <form id="inputForm" class="input-row">
+      <button type="button" id="micBtn" class="icon-btn" title="Голос (скоро)">🎤</button>
+      <input id="textInput" type="text" placeholder="Спроси что-нибудь, сэр…" autocomplete="off" />
+      <button type="submit" class="send-btn">→</button>
+    </form>
+  </div>
+
+  <script src="voiceRecorder.js"></script>
+  <script src="overlay.js"></script>
+</body>
+</html>

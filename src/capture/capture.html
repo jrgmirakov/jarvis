@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<title>Jarvis Capture</title>
+<style>
+  html, body { margin:0; padding:0; width:100%; height:100%; background: transparent; overflow: hidden; cursor: crosshair; }
+  #dim { position: fixed; inset: 0; background: rgba(0,0,0,0.15); }
+  #rect {
+    position: fixed;
+    border: 2px solid #ffb020;
+    background: rgba(255,176,32,0.08);
+    box-shadow: 0 0 0 4000px rgba(0,0,0,0.25);
+    display: none;
+  }
+  #label {
+    position: fixed;
+    background: #ffb020;
+    color: #1a1207;
+    font: 700 11px 'Segoe UI', sans-serif;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transform: translateY(-22px);
+  }
+</style>
+</head>
+<body>
+  <div id="rect"><div id="label">выделение…</div></div>
+  <script src="capture.js"></script>
+</body>
+</html>
